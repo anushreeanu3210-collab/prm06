@@ -1,1 +1,2 @@
 good morning
+nice day
